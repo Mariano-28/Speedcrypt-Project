@@ -74,7 +74,13 @@ namespace SpcUtility
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Speedcrypt Utility...";
             TopMost = true;
-            
+            // =======================================================================
+            // ENTERPRISE HIGH-DPI SCALING MITIGATION
+            // =======================================================================
+            // SECURE: Disable automatic font-based scaling to enforce pixel-perfect 
+            // layout layout constraints across different system DPI settings.
+            AutoScaleMode = AutoScaleMode.None;
+
             // Form Images
             picGrad.Image = Image.FromStream(new MemoryStream(Allicon.Gradient));
             picGrad.BackgroundImageLayout = ImageLayout.Stretch;

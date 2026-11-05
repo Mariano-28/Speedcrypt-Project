@@ -184,8 +184,15 @@ namespace Speedcrypt
             Icon = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
             StartPosition = FormStartPosition.CenterScreen;
             Text = ForAllUnits.Ver; // Assigns the active application version string to the window title bar
-
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
+
+            // =======================================================================
+            // ENTERPRISE HIGH-DPI SCALING MITIGATION
+            // =======================================================================
+            // SECURE: Disable automatic font-based scaling to enforce pixel-perfect 
+            // layout layout constraints across different system DPI settings.
+            AutoScaleMode = AutoScaleMode.None;
 
             #endregion Form Settings
 

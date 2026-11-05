@@ -51,7 +51,7 @@ namespace Speedcrypt.Protect
     public class AntiTamperSpcUtility
     {
         // SHA-256 hash of the original SpcUtility.exe Generated with EasyHash
-        private readonly string expectedHash = "6AF8B0CC6DEE2638CDDEF34684C930706539A415FE83E498991968FCC1CFDABF";
+        private readonly string expectedHash = "E5B1D3B1BE447BA457E864699D4D0B56D0886A99465676135BEBC6B36A5740B6";
 
         // Full path to SpcUtility.exe in the program folder
         private readonly string filePath;

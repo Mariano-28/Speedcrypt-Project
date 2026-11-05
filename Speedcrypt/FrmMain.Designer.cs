@@ -888,6 +888,8 @@
             // 
             // grbExcept
             // 
+            this.grbExcept.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.grbExcept.Controls.Add(this.picAutom);
             this.grbExcept.Controls.Add(this.labAutomdel);
             this.grbExcept.Controls.Add(this.labErrLog);
@@ -942,6 +944,8 @@
             // 
             // grbOthers
             // 
+            this.grbOthers.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.grbOthers.Controls.Add(this.btnCapture);
             this.grbOthers.Controls.Add(this.labScreen);
             this.grbOthers.Controls.Add(this.picScreen);
@@ -981,6 +985,8 @@
             // 
             // grbSecurity
             // 
+            this.grbSecurity.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.grbSecurity.Controls.Add(this.labUtil);
             this.grbSecurity.Controls.Add(this.picUtil);
             this.grbSecurity.Controls.Add(this.labTamp);
@@ -1064,8 +1070,9 @@
             // 
             this.listMast.Activation = System.Windows.Forms.ItemActivation.OneClick;
             this.listMast.AllowDrop = true;
-            this.listMast.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left)));
+            this.listMast.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.listMast.BackColor = System.Drawing.Color.White;
             this.listMast.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.listMast.ForeColor = System.Drawing.Color.Black;
@@ -1271,6 +1278,8 @@
             // 
             // grbUser
             // 
+            this.grbUser.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
             this.grbUser.Controls.Add(this.listSett);
             this.grbUser.Location = new System.Drawing.Point(1, 3);
             this.grbUser.Name = "grbUser";
@@ -1281,7 +1290,8 @@
             // 
             // listSett
             // 
-            this.listSett.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.listSett.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
             this.listSett.HideSelection = false;
             this.listSett.Location = new System.Drawing.Point(3, 16);
             this.listSett.Name = "listSett";
@@ -1291,6 +1301,9 @@
             // 
             // grbSelfTest
             // 
+            this.grbSelfTest.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.grbSelfTest.Controls.Add(this.listTest);
             this.grbSelfTest.Location = new System.Drawing.Point(580, 3);
             this.grbSelfTest.Name = "grbSelfTest";
@@ -1301,7 +1314,9 @@
             // 
             // listTest
             // 
-            this.listTest.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.listTest.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.listTest.HideSelection = false;
             this.listTest.Location = new System.Drawing.Point(3, 16);
             this.listTest.Name = "listTest";
@@ -2026,6 +2041,7 @@
             this.Controls.Add(this.bToolStrip);
             this.Controls.Add(this.toolButton);
             this.Controls.Add(this.bMenuStrip1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MainMenuStrip = this.bMenuStrip1;
             this.Name = "FrmMain";
             this.Text = "FrmMain";
