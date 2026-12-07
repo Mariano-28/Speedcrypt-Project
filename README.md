@@ -1,5 +1,5 @@
 # 🔒 Speedcrypt File Encryption 🔓
-### A Powerful File Encryptor & Complete Crypto Suite!
+### Open-Source File Encryption & Cryptographic Suite for Windows
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  
 [![GitHub issues](https://img.shields.io/github/issues/Mariano-28/Speedcrypt-Project)](https://github.com/Mariano-28/Speedcrypt-Project/issues)  
