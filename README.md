@@ -119,10 +119,10 @@ The supported wiping methods are:
 
 ## 🔨Systemic Protection & Runtime Integrity
 
-#### Anti-Keylogger & Screen Capture Protection
-To reduce the risk of input sniffing or screen recording while entering passphrases, Speedcrypt includes two runtime safeguards:
-* **Anti-Keylogger Protection:** Uses Windows keyboard hooks to filter and obfuscate local keystrokes against basic user-mode input loggers.
-* **Screen Capture Protection:** Uses native Windows display flags to prevent standard screen-capture tools and background processes from recording sensitive windows.
+#### Desktop Isolation & Screen Capture Protection
+To protect passphrases and sensitive windows against user-mode keyloggers and screen-scraping tools, Speedcrypt combines two Win32 OS-level safeguards:
+* **Win32 Desktop Isolation (Anti-Keylogger):** Uses native Win32 APIs (`CreateDesktop`, `SwitchDesktop`, and `SetThreadDesktop`) to render password prompts inside a separate, isolated desktop object (`SecureDesktop`), preventing user-mode hooks, `GetAsyncKeyState` polling, and Raw Input listeners on `WinSta0\Default` from capturing keystrokes.
+* **Screen Capture Protection (`SetWindowDisplayAffinity`):** Interfaces with the Desktop Window Manager (DWM) via `SetWindowDisplayAffinity`—using `WDA_EXCLUDEFROMCAPTURE` on Windows 10 2004+ with automatic fallback to `WDA_MONITOR` on older builds—to exclude sensitive windows from screen capture and recording APIs.
 
 #### Power-On Self-Test (POST) & Autotest
 At startup, Speedcrypt runs an automated Power-On Self-Test (POST) routine to check that its cryptographic modules are working properly before processing any user data:
